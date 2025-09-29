@@ -82,7 +82,8 @@ reports.
 
 ## 🖼️ Demo
 
-https://i.imgur.com/dxKCk4a.png
+
+![Screenshot](https://i.imgur.com/dxKCk4a.png)
 
 - GUI main window\
 - Example PDF report with sway plots\
