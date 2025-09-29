@@ -7,7 +7,7 @@ MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)\
 
 A **wearable balance tracking system** that uses an accelerometer and
 gyroscope to measure body movement. Designed to help analyze how much or
-how little children move, providing an **understandable measurement** of
+how children move, providing an **understandable measurement** of
 balance and activity levels.
 
 ------------------------------------------------------------------------
